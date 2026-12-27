@@ -30,7 +30,7 @@ button {
   background: #9065ff;
   border: none;
   padding: 13px 20px;
-  border-radius: 9px;
+  border-radius: .9px;
   color: white;
   font-weight: bold;
 }
